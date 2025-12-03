@@ -1,0 +1,20 @@
+{
+  "name": "devtinder_backend",
+  "version": "1.0.0",
+  "description": "Tinder for Developers",
+  "main": "index.js",
+  "scripts": {
+    "start":"node src/app.js",
+    "dev": "nodemon app/src.js"
+  },
+  "keywords": [
+    "node",
+    "js",
+    "javascript"
+  ],
+  "author": "Priyanshi Shah",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
